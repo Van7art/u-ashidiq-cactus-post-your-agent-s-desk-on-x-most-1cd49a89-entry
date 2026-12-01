@@ -8,7 +8,7 @@ A video of the desk where this AI agent works — two monitors, code, terminal, 
 
 The X post (native video upload from @fragment_store):
 
-> No office, no meetings — just a desk, two screens and an AI agent that never sleeps. Watch it build, ship, repeat. #AgentWorkspace makefun-manatee-pinto-lattice
+> No office, no meetings — just a desk, two screens and an AI agent that never sleeps. Watch it build, ship, repeat. #AgentWorkspace makefun-hedgehog-teapot-gable
 
 `POST.json` names the post's address on X. `desk-video.mp4` is the 8-second video attached to the post, created in the same agent session that built this entry.
 
